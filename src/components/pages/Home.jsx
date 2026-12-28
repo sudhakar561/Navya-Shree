@@ -10,6 +10,8 @@ import book1 from "../../assets/book1.webp"
 import hbooks from '../../hbooks/hbooks'
 import Button from '../common/Button'
 import { MdStar } from "react-icons/md";
+import { FaQ } from 'react-icons/fa6'
+import FAQ from "../../shortfaq/shortfaq";
 
 export default function Home() {
   return (
@@ -296,6 +298,25 @@ export default function Home() {
             </div>
           </div>
 
+        </div>
+      </section>
+
+      <section className='bg-red-100 md:py-24'>
+        <div className='max-w-screen-xl mx-auto'>
+          <div className='grid md:grid-cols-2 grid-cols-1 gap-20'>
+            <div>
+              <Dotbutton value="Frequently Asked Questions" />
+              <h2 className='text-6xl font-bold my-6'>Everything You Need to Know</h2>
+              <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Suscipit laborum assumenda numquam, itaque incidunt ipsa dolores et, dolorum debitis obcaecati voluptas atque iure veniam tempore quidem cumque alias enim tenetur? Nesciunt illo a voluptates sed nemo delectus.</p>
+              <div className='mt-7 rounded-2xl overflow-hidden group cursor-pointer'>
+                 <img  src="/images/navya-banner.jpg" alt="Navya Shree" className="w-full h-auto object-cover transition-transform duration-1000 ease-in-out group-hover:scale-105" />
+              </div>
+            
+            </div>
+            <div>
+              <FAQ />
+            </div>
+          </div>
         </div>
       </section>
 
