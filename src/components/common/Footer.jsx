@@ -181,7 +181,7 @@ export default function Footer() {
 
         <div className="relative overflow-hidden border-t border-white/10 pt-5">
           <p className="relative z-10 text-xs text-[#b19a9c]">
-            © 2026{' '}
+            © 2027{' '}
             <a
               href="./"
               className="font-semibold text-[#f0e2e1] transition-colors hover:text-white"
