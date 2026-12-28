@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  /* Fonts */
+  --font-heading: "DM Sans", sans-serif;
+  --font-body: "Poppins", sans-serif;
+
+  /* Primary Color */
+  --color-primary: #bf353e;
+}
+
+/* Global Font */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  font-weight: 400;
+  margin: 0;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+/* Buttons and Navigation */
+button, nav, .nav-link {
+  font-family: var(--font-heading);
+}
